@@ -6,7 +6,7 @@ import React from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faDownload } from '@fortawesome/free-solid-svg-icons';
 import { motion } from "framer-motion";
-import resume from "../assets/Resume.pdf"
+import resume from "../assets/Sri Tony-BSc(IT)-2025.pdf"
 
 const hvariant = {
   hidden: { opacity: 0, y: 75 },
