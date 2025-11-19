@@ -57,7 +57,7 @@ function Contact() {
           <h3>LinkedIn</h3>
         </motion.a>
         
-        <motion.a href="https://x.com/Dhakshan54?t=eXgmTkI_VJgOhA11pHO2iA&s=09" target="_blank" rel="noopener noreferrer" className="contact-link" variants={avariant}>
+        <motion.a href="link" target="_blank" rel="noopener noreferrer" className="contact-link" variants={avariant}>
           <FontAwesomeIcon icon={faXTwitter} size="2x" />
           <h3>Twitter (X)</h3>
         </motion.a>
